@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="แดชบอร์ดสถานการณ์โรคติดต่อ ประเทศไทย รายวันและรายสัปดาห์ (ข้อมูลไม่ระบุตัวบุคคล) · Thailand infectious disease situation dashboard" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#0b2a6f" />
+    <title>DDS Situation Dashboard · สถานการณ์โรคติดต่อ</title>
+    <link rel="icon" href="assets/moph-logo.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip" href="#main">ข้ามไปเนื้อหา / Skip to content</a>
+    <div id="app" class="view-daily">
+      <div id="notice" class="notice" role="status" hidden></div>
+      <div id="dashboard" class="dashboard">
+        <div id="demo-banner" class="demo-banner" role="note" hidden></div>
+        <div id="staff-bar" class="staff-bar" role="note" hidden></div>
+        <header class="hero">
+          <div class="hero-deco" aria-hidden="true"></div>
+          <svg class="hero-particles" aria-hidden="true" viewBox="0 0 600 160" preserveAspectRatio="xMaxYMid slice">
+            <g class="pt pt1"><circle cx="415" cy="64" r="12" /><path d="M426.9 65.9L432.8 66.8M423.5 72.5L427.7 76.7M416.9 75.9L417.8 81.8M409.6 74.7L406.8 80.0M404.3 69.4L399.0 72.2M403.1 62.1L397.2 61.2M406.5 55.5L402.3 51.3M413.1 52.1L412.2 46.2M420.4 53.3L423.2 48.0M425.7 58.6L431.0 55.8" /><circle class="k" cx="435.0" cy="67.2" r="2.2" /><circle class="k" cx="429.3" cy="78.3" r="2.2" /><circle class="k" cx="418.2" cy="84.0" r="2.2" /><circle class="k" cx="405.8" cy="82.0" r="2.2" /><circle class="k" cx="397.0" cy="73.2" r="2.2" /><circle class="k" cx="395.0" cy="60.8" r="2.2" /><circle class="k" cx="400.7" cy="49.7" r="2.2" /><circle class="k" cx="411.8" cy="44.0" r="2.2" /><circle class="k" cx="424.2" cy="46.0" r="2.2" /><circle class="k" cx="433.0" cy="54.8" r="2.2" /><circle class="k" cx="411" cy="61" r="2" /><circle class="k" cx="419" cy="66" r="1.6" /><circle class="k" cx="414" cy="70" r="1.3" /></g>
+            <g class="pt pt2"><circle cx="530" cy="98" r="8.5" /><path d="M538.5 98.0L543.0 98.0M536.5 103.5L540.0 106.4M531.5 106.4L532.3 110.8M525.8 105.4L523.5 109.3M522.0 100.9L517.8 102.4M522.0 95.1L517.8 93.6M525.8 90.6L523.5 86.7M531.5 89.6L532.3 85.2M536.5 92.5L540.0 89.6" /><circle class="k" cx="544.8" cy="98.0" r="1.8" /><circle class="k" cx="541.3" cy="107.5" r="1.8" /><circle class="k" cx="532.6" cy="112.6" r="1.8" /><circle class="k" cx="522.6" cy="110.8" r="1.8" /><circle class="k" cx="516.1" cy="103.1" r="1.8" /><circle class="k" cx="516.1" cy="92.9" r="1.8" /><circle class="k" cx="522.6" cy="85.2" r="1.8" /><circle class="k" cx="532.6" cy="83.4" r="1.8" /><circle class="k" cx="541.3" cy="88.5" r="1.8" /><circle class="k" cx="527.5" cy="96" r="1.5" /><circle class="k" cx="533" cy="100.5" r="1.2" /></g>
+            <g class="pt pt3"><circle cx="345" cy="98" r="5.5" /><path d="M350.3 99.4L353.7 100.3M347.2 103.0L348.6 106.2M342.4 102.9L340.8 106.0M339.6 99.0L336.2 99.7M340.8 94.4L338.2 92.1M345.2 92.5L345.3 89.0M349.4 94.7L352.2 92.7" /><circle class="k" cx="355.0" cy="100.7" r="1.4" /><circle class="k" cx="349.2" cy="107.5" r="1.4" /><circle class="k" cx="340.1" cy="107.2" r="1.4" /><circle class="k" cx="334.8" cy="99.9" r="1.4" /><circle class="k" cx="337.1" cy="91.2" r="1.4" /><circle class="k" cx="345.4" cy="87.6" r="1.4" /><circle class="k" cx="353.4" cy="91.8" r="1.4" /><circle class="k" cx="345" cy="98" r="1.3" /></g>
+            <g class="pt pt4"><circle cx="578" cy="60" r="4.5" /><path d="M581.9 62.2L584.5 63.8M578.0 64.5L578.0 67.5M574.1 62.2L571.5 63.8M574.1 57.8L571.5 56.2M578.0 55.5L578.0 52.5M581.9 57.8L584.5 56.2" /><circle class="k" cx="585.6" cy="64.4" r="1.3" /><circle class="k" cx="578.0" cy="68.8" r="1.3" /><circle class="k" cx="570.4" cy="64.4" r="1.3" /><circle class="k" cx="570.4" cy="55.6" r="1.3" /><circle class="k" cx="578.0" cy="51.2" r="1.3" /><circle class="k" cx="585.6" cy="55.6" r="1.3" /></g>
+            <circle class="pt pt5 ring" cx="475" cy="80" r="22" />
+          </svg>
+          <div class="hero-top">
+            <div class="brand">
+              <img src="assets/moph-logo.svg" alt="" width="46" height="46" />
+              <div>
+                <div class="brand-name" data-t="ministry"></div>
+                <div class="brand-sub" data-t="ministrySub"></div>
+              </div>
+            </div>
+            <div class="hero-text">
+              <h1 id="title"></h1>
+              <p class="hero-sub" data-t="subtitle"></p>
+            </div>
+            <div class="hero-controls no-export">
+              <div class="seg" role="group" aria-label="Daily / Weekly">
+                <button type="button" data-view="daily" data-t="daily"></button>
+                <button type="button" data-view="weekly" data-t="weekly"></button>
+              </div>
+              <button type="button" id="lang-btn" class="lang-btn"></button>
+              <button type="button" id="btn-login" class="lang-btn login-btn" aria-haspopup="dialog" aria-controls="login-dialog">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2" /><path id="login-shackle" d="M8 10.5V7.5a4 4 0 0 1 8 0v3" /></svg><span id="login-label"></span>
+              </button>
+            </div>
+          </div>
+          <div class="hero-scope" aria-live="polite">
+            <div class="hs-item hs-dz">
+              <span class="hs-k" data-t="disease"></span>
+              <span class="hs-v" id="sc-dz"></span>
+              <span class="hs-s" id="sc-g"></span>
+            </div>
+            <div class="hs-item hs-area">
+              <span class="hs-k" data-t="area"></span>
+              <span class="hs-v" id="sc-prov"></span>
+              <span class="hs-s" id="sc-r"></span>
+            </div>
+            <div class="hs-item hs-per">
+              <span class="hs-k" id="sc-per-k"></span>
+              <div class="hs-step">
+                <button type="button" class="hs-arrow no-export" id="hdr-prev"><span aria-hidden="true">‹</span><span class="sr" data-t="prev"></span></button>
+                <span class="hs-v sm" id="sc-per"></span>
+                <button type="button" class="hs-arrow no-export" id="hdr-next"><span aria-hidden="true">›</span><span class="sr" data-t="next"></span></button>
+              </div>
+              <span class="hs-s" id="sc-per-s"></span>
+            </div>
+            <div class="hs-actions no-export">
+              <button type="button" class="quick-open" id="btn-quick" aria-haspopup="dialog" aria-controls="quick-dialog" aria-keyshortcuts="/">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5 5" /></svg><span data-t="quickAsk"></span><kbd aria-hidden="true">/</kbd>
+              </button>
+              <button type="button" class="filter-open" id="btn-filter" aria-haspopup="dialog" aria-controls="filter-panel">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18l-7 8.5V19l-4 2v-8.5z" /></svg><span data-t="filter"></span><span class="badge" id="filter-badge" hidden></span>
+              </button>
+            </div>
+          </div>
+        </header>
+
+        <main id="main" class="grid" aria-busy="true">
+          <section class="card kpi a-new" aria-labelledby="h-new">
+            <div class="kpi-head">
+              <span class="icon icon-new" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M10 4h4v6h6v4h-6v6h-4v-6H4v-4h6z" /></svg>
+              </span>
+              <h2 id="h-new" data-t="newCases"></h2>
+            </div>
+            <div class="kpi-body">
+              <div class="kpi-main">
+                <div class="kpi-num xl" id="v-new">–</div>
+                <div class="kpi-unit" data-t="cases"></div>
+              </div>
+              <div class="kpi-delta">
+                <div class="delta-label" id="l-new"></div>
+                <div class="delta" id="d-new"></div>
+                <div class="delta-sub" id="s-new"></div>
+              </div>
+            </div>
+            <div class="kpi-rate" id="r-new"></div>
+            <div class="spark-wrap">
+              <div class="spark-cap"><span id="sp-new-cap"></span><span id="sp-new-max"></span></div>
+              <div class="spark" id="sp-new"></div>
+            </div>
+          </section>
+
+          <section class="card kpi a-total" aria-labelledby="h-total">
+            <div class="kpi-head">
+              <span class="icon icon-total" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.2" /><circle cx="5.5" cy="9.5" r="2.4" /><circle cx="18.5" cy="9.5" r="2.4" /><path d="M6.5 19c0-3.3 2.5-5.6 5.5-5.6s5.5 2.3 5.5 5.6zM1.5 18c0-2.5 1.7-4.3 4-4.3.8 0 1.5.2 2.1.5-1 1.1-1.6 2.4-1.8 3.8zM22.5 18c0-2.5-1.7-4.3-4-4.3-.8 0-1.5.2-2.1.5 1 1.1 1.6 2.4 1.8 3.8z" /></svg>
+              </span>
+              <h2 id="h-total" data-t="totalCases"></h2>
+            </div>
+            <div class="kpi-body">
+              <div class="kpi-main">
+                <div class="kpi-num lg accent" id="v-total">–</div>
+                <div class="kpi-unit" data-t="cases"></div>
+              </div>
+              <div class="kpi-delta">
+                <div class="delta-label" id="l-total"></div>
+                <div class="delta" id="d-total"></div>
+              </div>
+            </div>
+            <div class="kpi-rate" id="r-total"></div>
+            <div class="spark-wrap">
+              <div class="spark-cap"><span data-t="cumSince"></span><span id="sp-cum-max"></span></div>
+              <div class="cum" id="sp-cum"></div>
+            </div>
+          </section>
+
+          <section class="card kpi a-deaths" aria-label="Deaths">
+            <div class="death-block">
+              <div class="kpi-head">
+                <span class="icon icon-ribbon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M12 2.5c-2.4 0-4.2 1.9-4.2 4.3 0 1.6.7 3.3 1.8 5.1L4.8 19.6l2.9 1.7 4.3-6.6 4.3 6.6 2.9-1.7-4.8-7.7c1.1-1.8 1.8-3.5 1.8-5.1 0-2.4-1.8-4.3-4.2-4.3zm0 3c.7 0 1.2.6 1.2 1.3 0 .8-.4 1.8-1.2 3.1-.8-1.3-1.2-2.3-1.2-3.1 0-.7.5-1.3 1.2-1.3z" /></svg>
+                </span>
+                <h2 data-t="newDeaths"></h2>
+              </div>
+              <div class="kpi-body">
+                <div class="kpi-main">
+                  <div class="kpi-num lg ink" id="v-ndeath">–</div>
+                  <div class="kpi-unit" data-t="deaths"></div>
+                </div>
+                <div class="kpi-delta">
+                  <div class="delta-label" id="l-ndeath"></div>
+                  <div class="delta" id="d-ndeath"></div>
+                </div>
+              </div>
+            </div>
+            <div class="death-block">
+              <div class="kpi-head">
+                <span class="icon icon-group" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="2.6" /><circle cx="6.5" cy="9" r="2" /><circle cx="17.5" cy="9" r="2" /><path d="M7.8 17.5c0-2.8 1.9-4.8 4.2-4.8s4.2 2 4.2 4.8zM3 16.8c0-2 1.4-3.5 3.3-3.5.6 0 1.1.1 1.6.4-.8.9-1.3 2-1.4 3.1zM21 16.8c0-2-1.4-3.5-3.3-3.5-.6 0-1.1.1-1.6.4.8.9 1.3 2 1.4 3.1z" /></svg>
+                </span>
+                <h2 data-t="totalDeaths"></h2>
+              </div>
+              <div class="kpi-body">
+                <div class="kpi-main">
+                  <div class="kpi-num lg muted-num" id="v-tdeath">–</div>
+                  <div class="kpi-unit" data-t="deaths"></div>
+                </div>
+                <div class="kpi-delta">
+                  <div class="delta-label" id="l-tdeath"></div>
+                  <div class="delta" id="d-tdeath"></div>
+                </div>
+              </div>
+            </div>
+            <div class="cfr">
+              <div>
+                <div class="cfr-k" data-t="cfr"></div>
+                <div class="cfr-s" data-t="cfrNote"></div>
+              </div>
+              <div class="cfr-v" id="v-cfr">–</div>
+            </div>
+          </section>
+
+          <section class="card trend-card a-trend">
+            <div class="card-title-row">
+              <h2 id="h-trend"></h2>
+              <div class="trend-tools">
+                <div class="legend" id="trend-legend" aria-hidden="true">
+                  <span class="lg-solid"></span><span id="lg-trend"></span>
+                  <span class="lg-dash"></span><span data-t="prelim"></span>
+                </div>
+                <div class="seg-f seg-sm no-export" role="group" id="curve-seg">
+                  <button type="button" data-curve="w" data-t="curveWeekly"></button>
+                  <button type="button" data-curve="d" data-t="curveDaily"></button>
+                </div>
+              </div>
+            </div>
+            <div id="trend-chart" class="trend-chart"></div>
+            <p class="curve-note no-export" id="curve-note" hidden></p>
+          </section>
+
+          <section class="card chart-card a-age">
+            <div class="card-title-row">
+              <h2 id="h-age"></h2>
+              <button type="button" class="table-btn no-export" data-table="age" data-t="tableView"></button>
+            </div>
+            <div id="age-chart" class="bars-host"></div>
+            <div id="age-table" class="table-host" hidden></div>
+          </section>
+
+          <section class="card chart-card a-top">
+            <div class="card-title-row">
+              <h2 id="h-top"></h2>
+              <button type="button" class="table-btn no-export" data-table="top" data-t="tableView"></button>
+            </div>
+            <div id="top-chart" class="bars-host"></div>
+            <div id="top-table" class="table-host" hidden></div>
+          </section>
+
+          <section class="card sum-card a-sum" aria-labelledby="h-sum">
+            <div class="card-title-row">
+              <h2 id="h-sum" data-t="sumTitle"></h2>
+            </div>
+            <table class="sum-table" id="sum-table"></table>
+          </section>
+
+          <div class="side a-side">
+            <section class="card info-card a-info" aria-labelledby="h-info">
+              <div class="info-head">
+                <span class="icon-info" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" /><path d="M12 7v6.5M12 16.2v.3" /></svg>
+                </span>
+                <h2 id="h-info" data-t="dzInfo"></h2>
+              </div>
+              <dl class="dz-list" id="dz-list"></dl>
+              <div class="def-links no-export" id="def-links"></div>
+              <div class="field-links no-export" id="field-links" hidden></div>
+              <dl class="info-list" id="info"></dl>
+            </section>
+
+          <section class="card map-card a-map">
+            <div class="card-title-row">
+              <div>
+                <h2 id="map-title"></h2>
+                <div class="card-sub" id="map-sub"></div>
+              </div>
+              <button type="button" class="table-btn no-export" data-table="map" data-t="tableView"></button>
+            </div>
+            <nav class="map-crumbs no-export" id="map-crumbs" aria-label="map level"></nav>
+            <div id="map-chart" class="map-host"></div>
+            <div id="map-table" class="table-host map-table" hidden></div>
+            <div class="map-legend" id="map-legend"></div>
+            <p class="map-hint no-export" id="map-hint"></p>
+          </section>
+          </div>
+        </main>
+
+        <section class="field-band no-export" id="field-band" aria-labelledby="h-field" hidden>
+          <h2 id="h-field">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5 5" /></svg>
+            <span data-t="fieldTitle"></span>
+          </h2>
+          <div class="fb-group">
+            <h3 data-t="fieldRefs"></h3>
+            <ul class="fb-links" id="fb-refs"></ul>
+          </div>
+          <div class="fb-group">
+            <h3 data-t="fieldContact"></h3>
+            <ul class="fb-links" id="fb-contacts"></ul>
+          </div>
+        </section>
+
+        <footer class="foot">
+          <div class="foot-src">
+            <div><b data-t="source"></b> : <span data-t="sourceText"></span></div>
+            <div><b data-t="developer"></b> : <span data-t="developerText"></span></div>
+            <span id="status" class="status no-export" role="status"></span>
+          </div>
+          <div class="foot-exp no-export" role="group" aria-labelledby="exp-label">
+            <span class="exp-label" id="exp-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0-4.5-4.5M12 14l4.5-4.5M4 15v4.5h16V15" /></svg><span data-t="exportReport"></span></span>
+            <div class="export-buttons">
+              <button type="button" class="btn" id="btn-pdf" data-t="pdf"></button>
+              <button type="button" class="btn" id="btn-png" data-t="image"></button>
+              <button type="button" class="btn" id="btn-xlsx" data-t="excel"></button>
+              <button type="button" class="btn" id="btn-pptx" data-t="slides" title="PowerPoint 16:9"></button>
+              <button type="button" class="btn btn-link" id="btn-copy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4L12 18.4" /></svg><span data-t="copyLink"></span></button>
+            </div>
+          </div>
+        </footer>
+        <p class="source-notes"><span id="data-type"></span> · <span data-t="dataStatus"></span> · <span id="privacy-note"></span></p>
+      </div>
+    </div>
+    <dialog id="login-dialog" class="login-dialog no-export" aria-labelledby="login-title">
+      <form id="login-form" novalidate>
+        <div class="lg-head">
+          <span class="lg-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2" /><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" /></svg></span>
+          <h2 id="login-title" data-t="loginTitle"></h2>
+          <button type="button" class="dd-close" id="login-close"><span aria-hidden="true">×</span><span class="sr" data-t="close"></span></button>
+        </div>
+        <div class="lg-body">
+          <p class="lg-why" id="login-why"></p>
+          <div id="login-in">
+            <label class="lg-field"><span data-t="username"></span>
+              <input id="login-user" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="40" required />
+            </label>
+            <label class="lg-field"><span data-t="password"></span>
+              <input id="login-pass" name="password" type="password" autocomplete="current-password" maxlength="200" required />
+            </label>
+            <p class="lg-err" id="login-err" role="alert"></p>
+            <button type="submit" class="btn lg-go" id="login-go" data-t="loginGo"></button>
+            <p class="lg-note" data-t="loginNote"></p>
+          </div>
+          <div id="login-out" hidden>
+            <p class="lg-who" id="login-who"></p>
+            <button type="button" class="btn lg-go" id="btn-logout" data-t="logout"></button>
+          </div>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="quick-dialog" class="quick-dialog no-export" aria-labelledby="quick-title">
+      <div class="q-head">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5 5" /></svg>
+        <h2 id="quick-title" class="sr" data-t="quickTitle"></h2>
+        <input id="quick-input" type="search" autocomplete="off" spellcheck="false" enterkeyhint="go" aria-labelledby="quick-title" aria-describedby="quick-hint" aria-controls="quick-out" />
+        <button type="button" class="btn q-go" id="quick-go" data-t="quickGo"></button>
+        <button type="button" class="dd-close" id="quick-close"><span aria-hidden="true">×</span><span class="sr" data-t="close"></span></button>
+      </div>
+      <div class="q-out" id="quick-out" aria-live="polite"></div>
+      <p class="q-hint" id="quick-hint" data-t="quickHint"></p>
+    </dialog>
+    <dialog id="filter-panel" class="filter-panel no-export" aria-labelledby="h-filter">
+      <div class="fp-head">
+        <span class="icon-filter" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18l-7 8.5V19l-4 2v-8.5z" /></svg></span>
+        <h2 id="h-filter" data-t="filter"></h2>
+        <button type="button" class="reset-btn no-export" id="btn-reset">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3M4.5 4.5v4h4" /></svg>
+                <span data-t="reset"></span>
+              </button>
+        <button type="button" class="dd-close" id="fp-close"><span aria-hidden="true">×</span><span class="sr" data-t="close"></span></button>
+      </div>
+      <div class="fp-body">
+        <h3 class="sub-head" data-t="filterData"></h3>
+        <div class="filter-controls">
+              <div class="field" id="f-date">
+                <label for="in-date" data-t="date"></label>
+                <div class="stepper">
+                  <button type="button" class="step" id="date-prev" data-step="-1"><span aria-hidden="true">‹</span><span class="sr" data-t="prev"></span></button>
+                  <input type="date" id="in-date" />
+                  <button type="button" class="step" id="date-next" data-step="1"><span aria-hidden="true">›</span><span class="sr" data-t="next"></span></button>
+                </div>
+              </div>
+              <div class="field" id="f-week" hidden>
+                <label for="in-week" data-t="week"></label>
+                <div class="stepper">
+                  <button type="button" class="step" id="week-prev" data-step="-1"><span aria-hidden="true">‹</span><span class="sr" data-t="prev"></span></button>
+                  <select id="in-week"></select>
+                  <button type="button" class="step" id="week-next" data-step="1"><span aria-hidden="true">›</span><span class="sr" data-t="next"></span></button>
+                </div>
+              </div>
+              <div class="field">
+                <span class="field-label" id="l-basis" data-t="basis"></span>
+                <div class="seg-f" role="group" aria-labelledby="l-basis">
+                  <button type="button" data-basis="o" data-t="onset"></button>
+                  <button type="button" data-basis="t" data-t="treat"></button>
+                  <button type="button" data-basis="r" data-t="reportDate"></button>
+                </div>
+              </div>
+              <div class="field">
+                <label for="in-group" data-t="diseaseGroup"></label>
+                <select id="in-group"></select>
+              </div>
+              <div class="field">
+                <label for="in-disease" data-t="disease"></label>
+                <select id="in-disease"></select>
+              </div>
+              <div class="field">
+                <label for="in-region" data-t="healthRegion"></label>
+                <select id="in-region"></select>
+              </div>
+              <div class="field">
+                <label for="in-prov" data-t="province"></label>
+                <select id="in-prov"></select>
+              </div>
+              <div class="field">
+                <label for="in-amp" data-t="district"></label>
+                <select id="in-amp"></select>
+              </div>
+            </div>
+        <div class="display-opts" role="group" aria-labelledby="h-display">
+              <h3 class="sub-head" id="h-display" data-t="display"></h3>
+              <div class="field">
+                <span class="field-label" id="l-metric" data-t="metric"></span>
+                <div class="seg-f" role="group" aria-labelledby="l-metric">
+                  <button type="button" data-metric="c" data-t="mCases"></button>
+                  <button type="button" data-metric="d" data-t="mDeaths"></button>
+                </div>
+              </div>
+              <div class="field">
+                <span class="field-label" id="l-unit" data-t="unit"></span>
+                <div class="seg-f" role="group" aria-labelledby="l-unit">
+                  <button type="button" data-unit="n" data-t="unitCount"></button>
+                  <button type="button" data-unit="r" data-t="unitRate"></button>
+                </div>
+              </div>
+            </div>
+      </div>
+      <div class="fp-foot">
+        <button type="button" class="btn btn-primary" id="fp-done" data-t="showResults"></button>
+      </div>
+    </dialog>
+    <dialog id="def-dialog" class="def-dialog no-export" aria-labelledby="dd-title">
+      <div class="dd-head">
+        <div class="dd-head-text">
+          <div class="dd-group" id="dd-group"></div>
+          <h2 id="dd-title"></h2>
+          <div class="dd-en" id="dd-en"></div>
+          <div class="dd-chips" id="dd-chips"></div>
+        </div>
+        <button type="button" class="dd-close" id="dd-close"><span aria-hidden="true">×</span><span class="sr" data-t="close"></span></button>
+      </div>
+      <div class="dd-body" id="dd-body"></div>
+      <div class="dd-foot" id="dd-foot"></div>
+    </dialog>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

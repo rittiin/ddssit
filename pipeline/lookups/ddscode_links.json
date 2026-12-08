@@ -1,0 +1,968 @@
+{
+ "source": "https://ddscode.pages.dev",
+ "codes": {
+  "1": {
+   "th": "อหิวาตกโรค",
+   "en": "Cholera",
+   "icd10": "A00, A00.0, A00.1, A00.9",
+   "organism": "1 Vibrio cholerae El Tor Inaba; 2 Vibrio cholerae El Tor Ogawa; 3 Vibrio cholerae El Tor Hikojima; 4 Vibrio cholerae O139; 5 Vibrio cholerae other or unspecified",
+   "category": "กลุ่มโรคระบบทางเดินอาหารและน้ำ",
+   "defs": [
+    {
+     "id": "D58",
+     "th": "อหิวาตกโรค",
+     "en": "Cholera"
+    }
+   ]
+  },
+  "2": {
+   "th": "โรคอุจจาระร่วงเฉียบพลัน",
+   "en": "Acute diarrhea",
+   "icd10": "A04, A04.0–A04.9, A08, A08.0–A08.5, A09, A09.0, A09.9",
+   "organism": "1 Escherichia coli (E.coli); 2 Norovirus; 3 Rotavirus; 4 Campylobacter spp.; 5 Yersinia enterocolitica; 6 Others; 9 Unknown",
+   "category": "กลุ่มอาการ",
+   "defs": [
+    {
+     "id": "D55",
+     "th": "โรคอุจจาระร่วงเฉียบพลัน",
+     "en": "Acute diarrhea"
+    }
+   ]
+  },
+  "3": {
+   "th": "อาหารเป็นพิษ",
+   "en": "Food poisoning",
+   "icd10": "A02, A02.0, A02.1, A02.2, A02.8, A02.9, A05, A05.0, A05.2-A05.4, A05.8-A05.9, A32.9",
+   "organism": "1 Vibrio parahaemolyticus; 2 Salmonella enterica serovar Enteritidis; 3 Salmonella enterica serovar Typhimurium; 4 Other Salmonella spp.; 5 Unspecified Salmonella spp.; 6 Staphylococcus spp.; 7 Listeria monocytogenes; 8 Clostridium perfringens; 9 Bacillus cereus; 10 Cyclospora spp.; 11 Others; 12 Unknown",
+   "category": "กลุ่มโรคระบบทางเดินอาหารและน้ำ",
+   "defs": [
+    {
+     "id": "D54",
+     "th": "โรคอาหารเป็นพิษ",
+     "en": "Food poisoning"
+    }
+   ]
+  },
+  "5": {
+   "th": "โรคบิดจากเชื้อชิเกลลา",
+   "en": "Shigellosis dysentery, Bacillary dysentery",
+   "icd10": "A03, A03.0–A03.3, A03.8–A03.9",
+   "organism": "1 Shigella dysenteriae; 2 Shigella flexneri; 3 Shigella boydii; 4 Shigella sonnei; 5 Other Shigellosis; 6 Shigellosis, unspecified",
+   "category": "กลุ่มโรคระบบทางเดินอาหารและน้ำ",
+   "defs": [
+    {
+     "id": "D56",
+     "th": "โรคบิดชิเกลโลซิส",
+     "en": "Shigellosis, Bacillary dysentery"
+    }
+   ]
+  },
+  "6": {
+   "th": "โรคบิดมีตัวหรือโรคบิดจากเชื้ออะมีบา",
+   "en": "Amoebic dysentery, Amoebiasis",
+   "icd10": "A06, A06.0-A06.9",
+   "organism": "1 Acute amoebic dysentery; 2 Chronic intestinal amoebiasis; 3 Amoebic nondysenteric colitis; 4 Amoeboma of intestine; 5 Amoebic liver abscess; 6 Amoebic lung abscess; 7 Amoebic brain abscess; 8 Cutaneous amoebiasis; 9 Amoebic infection of other sites; 10 Amoebiasis, unspecified",
+   "category": "กลุ่มโรคระบบทางเดินอาหารและน้ำ",
+   "defs": [
+    {
+     "id": "D57",
+     "th": "โรคบิดมีตัวหรือโรคบิดจากเชื้ออะมีบา",
+     "en": "Amoebic dysentery, Amoebiasis"
+    }
+   ]
+  },
+  "7": {
+   "th": "ไข้เอนเทอริค",
+   "en": "Enteric fever",
+   "icd10": "A01",
+   "organism": "1 Widal test positive; 9 Unknown",
+   "category": "กลุ่มโรคระบบทางเดินอาหารและน้ำ",
+   "defs": [
+    {
+     "id": "D49",
+     "th": "ไข้เอนเทอริค",
+     "en": "Enteric fever; Typhoid fever; Paratyphoid fever"
+    }
+   ]
+  },
+  "8": {
+   "th": "ไข้ไทฟอยด์หรือไข้รากสาดน้อย",
+   "en": "Typhoid fever",
+   "icd10": "A01.0",
+   "organism": "",
+   "category": "กลุ่มโรคระบบทางเดินอาหารและน้ำ",
+   "defs": [
+    {
+     "id": "D49",
+     "th": "ไข้เอนเทอริค",
+     "en": "Enteric fever; Typhoid fever; Paratyphoid fever"
+    }
+   ]
+  },
+  "9": {
+   "th": "ไข้พาราไทฟอยด์หรือไข้รากสาดเทียม",
+   "en": "Paratyphoid fever",
+   "icd10": "A01.1–A01.4",
+   "organism": "1 Paratyphoid fever A; 2 Paratyphoid fever B; 3 Paratyphoid fever C; 4 Paratyphoid fever, unspecified",
+   "category": "กลุ่มโรคระบบทางเดินอาหารและน้ำ",
+   "defs": [
+    {
+     "id": "D49",
+     "th": "ไข้เอนเทอริค",
+     "en": "Enteric fever; Typhoid fever; Paratyphoid fever"
+    }
+   ]
+  },
+  "10": {
+   "th": "โรคไวรัสตับอักเสบไม่ระบุชนิด",
+   "en": "Unspecified viral hepatitis",
+   "icd10": "B17.8–B17.9, B19.0, B19.9",
+   "organism": "",
+   "category": "กลุ่มโรคระบบทางเดินอาหารและน้ำ",
+   "defs": [
+    {
+     "id": "D52",
+     "th": "โรคไวรัสตับอักเสบเฉียบพลัน ไม่ระบุชนิด",
+     "en": "Acute hepatitis unspecified"
+    }
+   ]
+  },
+  "11": {
+   "th": "โรคไวรัสตับอักเสบเฉียบพลัน ชนิด เอ",
+   "en": "Acute hepatitis A Virus",
+   "icd10": "B15, B15.0, B15.9",
+   "organism": "",
+   "category": "กลุ่มโรคระบบทางเดินอาหารและน้ำ",
+   "defs": [
+    {
+     "id": "D51",
+     "th": "โรคไวรัสตับอักเสบเฉียบพลันชนิดเอและชนิดอี",
+     "en": "Acute hepatitis A and Acute hepatitis E"
+    }
+   ]
+  },
+  "12": {
+   "th": "โรคไวรัสตับอักเสบเฉียบพลัน ชนิด บี",
+   "en": "Acute hepatitis B Virus",
+   "icd10": "B16.0–B16.2, B16.9",
+   "organism": "",
+   "category": "กลุ่มโรคติดต่อทางเพศสัมพันธ์",
+   "defs": [
+    {
+     "id": "D71",
+     "th": "โรคไวรัสตับอักเสบเฉียบพลันชนิดบี ชนิดซี และชนิดดี",
+     "en": "Acute hepatitis B, Acute hepatitis C and Acute hepatitis D"
+    }
+   ]
+  },
+  "13": {
+   "th": "โรคไวรัสตับอักเสบเฉียบพลัน ชนิด ซี",
+   "en": "Acute hepatitis C Virus",
+   "icd10": "B17.1",
+   "organism": "",
+   "category": "กลุ่มโรคติดต่อทางเพศสัมพันธ์",
+   "defs": [
+    {
+     "id": "D71",
+     "th": "โรคไวรัสตับอักเสบเฉียบพลันชนิดบี ชนิดซี และชนิดดี",
+     "en": "Acute hepatitis B, Acute hepatitis C and Acute hepatitis D"
+    }
+   ]
+  },
+  "14": {
+   "th": "โรคตาแดง",
+   "en": "Conjunctivitis",
+   "icd10": "A36.86, A54.31, A74.0, B00.53, B02.31, B30.0–B30.3, B30.8–B30.9, B60.12, B60.13, H10.0, H13.1, H19.1",
+   "organism": "",
+   "category": "กลุ่มอาการ",
+   "defs": [
+    {
+     "id": "D61",
+     "th": "โรคตาแดงจากไวรัส",
+     "en": "Viral conjunctivitis"
+    }
+   ]
+  },
+  "15": {
+   "th": "ไข้หวัดใหญ่",
+   "en": "Influenza (Flu)",
+   "icd10": "J10-J11",
+   "organism": "1 Influenza A unknown subtype; 2 Influenza B; 3 Influenza A (H1); 4 Influenza A (H3); 7 Other specify; 9 Unknown",
+   "category": "กลุ่มโรคติดเชื้อระบบทางเดินหายใจ",
+   "defs": [
+    {
+     "id": "D28",
+     "th": "ไข้หวัดใหญ่",
+     "en": "Influenza"
+    }
+   ]
+  },
+  "16": {
+   "th": "ไข้หัดเยอรมัน",
+   "en": "Rubella",
+   "icd10": "B06, B06.9, B06.0, B06.8",
+   "organism": "1 IgM positive; 2 IgM negative; 3 Inconclusive; 9 Unknown",
+   "category": "กลุ่มโรคติดเชื้อที่ป้องกันได้ด้วยวัคซีน",
+   "defs": [
+    {
+     "id": "D38",
+     "th": "ไข้หัดเยอรมัน",
+     "en": "Rubella"
+    }
+   ]
+  },
+  "17": {
+   "th": "โรคสุกใสหรือโรคอีสุกอีใส",
+   "en": "Varicella, Chickenpox",
+   "icd10": "B01.0–B01.2, B01.8–B01.9",
+   "organism": "1 Varicella Zoster Virus; 2 IgM/IgG positive; 3 IgM/IgG negative; 9 Unknown",
+   "category": "กลุ่มโรคติดเชื้อที่ป้องกันได้ด้วยวัคซีน",
+   "defs": [
+    {
+     "id": "D46",
+     "th": "โรคสุกใส หรืออีสุกอีใส",
+     "en": "Varicella, Chickenpox"
+    }
+   ]
+  },
+  "18": {
+   "th": "ไข้ไม่ทราบสาเหตุ",
+   "en": "Fever of unknown origin (FUO), Fever without localizing signs (FWLS)",
+   "icd10": "R50.8, R50.9",
+   "organism": "",
+   "category": "กลุ่มอาการ",
+   "defs": [
+    {
+     "id": "D59",
+     "th": "ไข้ไม่ทราบสาเหตุ",
+     "en": "Pyrexia of unknown origin หรือ Fever of unknown origin: FUO"
+    }
+   ]
+  },
+  "19": {
+   "th": "ไข้กาฬหลังแอ่น",
+   "en": "Meningococcal meningitis",
+   "icd10": "A39.0, A39.2-A39.5, A39.8-A39.9",
+   "organism": "1 N. meningitides group A; 2 N. meningitides group B / E. coli K1; 3 N. meningitides group C; 4 N. meningitides group Y / W135; 5 N. meningitides group X; 6 N. meningitides unknown serogroup; 9 Unknown",
+   "category": "กลุ่มโรคติดเชื้อระบบประสาทส่วนกลาง",
+   "defs": [
+    {
+     "id": "D14",
+     "th": "ไข้กาฬหลังแอ่น",
+     "en": "Meningococcal meningitis"
+    }
+   ]
+  },
+  "20": {
+   "th": "โรคโปลิโอ",
+   "en": "Poliomyelitis",
+   "icd10": "A80.0-A80.4, A80.9",
+   "organism": "1 Wild type 1; 2 Wild type 2; 3 Wild type 3; 4 VAPP; 5 VDPV; 9 Unknown",
+   "category": "กลุ่มโรคติดเชื้อที่ป้องกันได้ด้วยวัคซีน",
+   "defs": [
+    {
+     "id": "D44",
+     "th": "โรคโปลิโอ",
+     "en": "Poliomyelitis"
+    }
+   ]
+  },
+  "21": {
+   "th": "ไข้หัดที่ไม่มีโรคแทรกซ้อน",
+   "en": "Measles",
+   "icd10": "B05.9",
+   "organism": "",
+   "category": "กลุ่มโรคติดเชื้อที่ป้องกันได้ด้วยวัคซีน",
+   "defs": [
+    {
+     "id": "D37",
+     "th": "ไข้หัด",
+     "en": "Measles"
+    }
+   ]
+  },
+  "22": {
+   "th": "ไข้หัดที่มีโรคแทรกซ้อน",
+   "en": "Measles with complication",
+   "icd10": "B05.0–B05.4, B05.8",
+   "organism": "1 IgM positive; 2 IgM negative; 3 Inconclusive; 9 Unknown",
+   "category": "กลุ่มโรคติดเชื้อที่ป้องกันได้ด้วยวัคซีน",
+   "defs": [
+    {
+     "id": "D37",
+     "th": "ไข้หัด",
+     "en": "Measles"
+    }
+   ]
+  },
+  "23": {
+   "th": "โรคคอตีบ",
+   "en": "Diphtheria",
+   "icd10": "A36.0–A36.3, A36.8–A36.9",
+   "organism": "1 Culture Positive, Toxin Positive; 2 Culture Positive, Toxin Negative; 3 Culture Negative; 4 No sample/Specimen collection",
+   "category": "กลุ่มโรคติดเชื้อที่ป้องกันได้ด้วยวัคซีน",
+   "defs": [
+    {
+     "id": "D40",
+     "th": "โรคคอตีบ",
+     "en": "Diphtheria"
+    }
+   ]
+  },
+  "24": {
+   "th": "โรคไอกรน",
+   "en": "Pertussis",
+   "icd10": "A37.0, A37.9",
+   "organism": "1 Bordetella pertussis; 2 Negative; 3 Inconclusive; 9 Unknown",
+   "category": "กลุ่มโรคติดเชื้อที่ป้องกันได้ด้วยวัคซีน",
+   "defs": [
+    {
+     "id": "D47",
+     "th": "โรคไอกรน",
+     "en": "Pertussis"
+    }
+   ]
+  },
+  "25": {
+   "th": "โรคบาดทะยัก",
+   "en": "Tetanus",
+   "icd10": "A34, A35",
+   "organism": "",
+   "category": "กลุ่มโรคติดเชื้อที่ป้องกันได้ด้วยวัคซีน",
+   "defs": [
+    {
+     "id": "D42",
+     "th": "โรคบาดทะยัก",
+     "en": "Tetanus"
+    }
+   ]
+  },
+  "26": {
+   "th": "ไข้เลือดออก",
+   "en": "Dengue hemorrhagic fever (DHF)",
+   "icd10": "A91.1, A91.9, A97.0, A97.1",
+   "organism": "1 DENV-1; 2 DENV-2; 3 DENV-3; 4 DENV-4; 9 Unknown",
+   "category": "กลุ่มโรคติดเชื้อที่นำโดยแมลง",
+   "defs": [
+    {
+     "id": "D21",
+     "th": "ไข้เลือดออก",
+     "en": "Dengue fever"
+    }
+   ]
+  },
+  "27": {
+   "th": "ไข้เลือดออกช็อก",
+   "en": "Dengue shock syndrome (DSS)",
+   "icd10": "A91.0, A97.2",
+   "organism": "1 DENV-1; 2 DENV-2; 3 DENV-3; 4 DENV-4; 9 Unknown",
+   "category": "กลุ่มโรคติดเชื้อที่นำโดยแมลง",
+   "defs": [
+    {
+     "id": "D21",
+     "th": "ไข้เลือดออก",
+     "en": "Dengue fever"
+    }
+   ]
+  },
+  "28": {
+   "th": "ไข้สมองอักเสบ",
+   "en": "Encephalitis",
+   "icd10": "A32.1, A81.1, A83.1–A83.5, A83.8–A83.9, A84.0–A84.1, A84.8–A84.9, A85.0–A85.2, A85.8, A86, A87.2, A92.2, B00.4, B01.1, B02.0, B58.2, B60.2, G04.2, G04.8–G04.9, G05.0-G05.2",
+   "organism": "1 Viral encephalitis; 2 Bacterial encephalitis; 3 Encephalitis, others; 4 Encephalitis, unspecified; 9 Unknown",
+   "category": "กลุ่มโรคติดเชื้อระบบประสาทส่วนกลาง",
+   "defs": [
+    {
+     "id": "D15",
+     "th": "ไข้สมองอักเสบไม่ระบุเชื้อสาเหตุ",
+     "en": "Unspecified encephalitis"
+    }
+   ]
+  },
+  "29": {
+   "th": "ไข้สมองอักเสบเจแปนนิส",
+   "en": "Japanese B encephalitis, J.E.",
+   "icd10": "A83.0",
+   "organism": "",
+   "category": "กลุ่มโรคติดเชื้อที่ป้องกันได้ด้วยวัคซีน",
+   "defs": [
+    {
+     "id": "D16",
+     "th": "ไข้สมองอักเสบเจแปนนิส",
+     "en": "Japanese B encephalitis"
+    }
+   ]
+  },
+  "30": {
+   "th": "ไข้มาลาเรีย",
+   "en": "Malaria",
+   "icd10": "B50.0, B50.8-B50.9, B51.0, B51.8-B51.9, B52.0, B52.8-B52.9, B53.0, B53.1, B53.8, B54",
+   "organism": "1 PF Plasmodium falciparum; 2 PV Plasmodium vivax; 3 PM Plasmodium malariae; 4 Mixed type; 5 PO Plasmodium ovale; 6 PK Plasmodium knowlesi; 9 Unknown",
+   "category": "กลุ่มโรคติดเชื้อที่นำโดยแมลง",
+   "defs": [
+    {
+     "id": "D20",
+     "th": "ไข้มาลาเรีย",
+     "en": "Malaria"
+    }
+   ]
+  },
+  "31": {
+   "th": "โรคปอดอักเสบหรือโรคปอดบวม",
+   "en": "Pneumonia",
+   "icd10": "J12.0, J12.2-J12.3, J12.8-J12.9, J13, J14, J15, J16.0, J16.8, J17.0-J17.1, J18.0-J18.2, J18.8-J18.9, J85.1",
+   "organism": "1 Viral pneumonia; 2 Pneumonia due to Streptococcus pneumoniae; 3 Pneumonia due to Hemophilus influenzae; 4 Bacterial pneumonia; 5 Pneumonia due to other infectious organisms, NEC; 9 Unknown",
+   "category": "กลุ่มโรคติดเชื้อระบบทางเดินหายใจ",
+   "defs": [
+    {
+     "id": "D29",
+     "th": "โรคปอดอักเสบ หรือโรคปอดบวม",
+     "en": "Pneumonia"
+    }
+   ]
+  },
+  "35": {
+   "th": "โรคเรื้อน",
+   "en": "Leprosy",
+   "icd10": "A30.0–A30.5, A30.8–A30.9, B92",
+   "organism": "",
+   "category": "กลุ่มโรคติดเชื้อจากการสัมผัส",
+   "defs": [
+    {
+     "id": "D64",
+     "th": "โรคเรื้อน",
+     "en": "Leprosy"
+    }
+   ]
+  },
+  "37": {
+   "th": "โรคซิฟิลิส/โรคซิฟิลิสแต่กำเนิด",
+   "en": "Syphilis",
+   "icd10": "A50.0–A50.7, A50.9, A51.0–A51.5, A51.9, A52.0–A52.3, A52.7–A52.9, A53.0, A53.9, O98.1",
+   "organism": "1 Primary syphilis; 2 Secondary syphilis; 3 Latent syphilis; 4 Tertiary syphilis; 5 Neurosyphilis; 6 Syphilis, unspecified",
+   "category": "กลุ่มโรคติดต่อทางเพศสัมพันธ์",
+   "defs": [
+    {
+     "id": "D67",
+     "th": "โรคซิฟิลิส",
+     "en": "Syphilis"
+    },
+    {
+     "id": "D68",
+     "th": "โรคซิฟิลิสแต่กำเนิด",
+     "en": "Congenital syphilis"
+    }
+   ]
+  },
+  "38": {
+   "th": "โรคหนองใน",
+   "en": "Gonorrhea",
+   "icd10": "A54.0–A54.6, A54.8–A54.9, O98.2, N74.3",
+   "organism": "",
+   "category": "กลุ่มโรคติดต่อทางเพศสัมพันธ์",
+   "defs": [
+    {
+     "id": "D72",
+     "th": "โรคหนองใน",
+     "en": "Gonorrhea"
+    }
+   ]
+  },
+  "39": {
+   "th": "โรคหนองในเทียม",
+   "en": "Non Gonococcal Urethritis (NGU)",
+   "icd10": "A56.0–A56.4, A56.8, N34.1–N34.3, N72",
+   "organism": "",
+   "category": "กลุ่มโรคติดต่อทางเพศสัมพันธ์",
+   "defs": [
+    {
+     "id": "D73",
+     "th": "โรคหนองในเทียม",
+     "en": "Non Gonococcal Urethritis: NGU"
+    }
+   ]
+  },
+  "40": {
+   "th": "โรคแผลริมอ่อน",
+   "en": "Chancroid",
+   "icd10": "A57",
+   "organism": "",
+   "category": "กลุ่มโรคติดต่อทางเพศสัมพันธ์",
+   "defs": [
+    {
+     "id": "D69",
+     "th": "โรคแผลริมอ่อน",
+     "en": "Chancroid"
+    }
+   ]
+  },
+  "41": {
+   "th": "กามโรคของต่อมและท่อน้ำเหลือง",
+   "en": "Lymphogranuloma venereum, Granuloma inguinale",
+   "icd10": "A55",
+   "organism": "",
+   "category": "กลุ่มโรคติดต่อทางเพศสัมพันธ์",
+   "defs": [
+    {
+     "id": "D65",
+     "th": "กามโรคของต่อมและท่อน้ำเหลือง",
+     "en": "Lymphogranuloma Venereum, Granuloma Inguinale"
+    }
+   ]
+  },
+  "42": {
+   "th": "โรคพิษสุนัขบ้าหรือโรคกลัวน้ำ",
+   "en": "Rabies, Hydrophobia",
+   "icd10": "A82",
+   "organism": "1 Sylvatic rabies; 2 Urban rabies; 3 Rabies, unspecified",
+   "category": "กลุ่มโรคติดต่อจากสัตว์สู่คน",
+   "defs": [
+    {
+     "id": "D34",
+     "th": "โรคพิษสุนัขบ้า หรือโรคกลัวน้ำ",
+     "en": "Rabies, Hydrophobia"
+    }
+   ]
+  },
+  "43": {
+   "th": "โรคเลปโตสไปโรสิส",
+   "en": "Leptospirosis, Weil’s disease",
+   "icd10": "A27.0, A27.8, A27.9",
+   "organism": "1 Leptospira interrogans serovar/serogroup strains; 2 Leptospira borgpetersenii serovar/serogroup strains; 3 Other pathogenic strains of Leptospira serovar/serogroup strains; 4 Unspecified",
+   "category": "กลุ่มโรคติดต่อจากสัตว์สู่คน",
+   "defs": [
+    {
+     "id": "D35",
+     "th": "โรคเลปโตสไปโรสิส",
+     "en": "Leptospirosis, Weil’s disease"
+    }
+   ]
+  },
+  "44": {
+   "th": "โรคสครับไทฟัส",
+   "en": "Scrub typhus",
+   "icd10": "A75.3, A75.9",
+   "organism": "1 Typhus fever due to Orientia tsutsugamushi; 2 Typhus fever, unspecified",
+   "category": "กลุ่มโรคติดเชื้อที่นำโดยแมลง",
+   "defs": [
+    {
+     "id": "D25",
+     "th": "โรคสครับไทฟัส",
+     "en": "Scrub typhus"
+    }
+   ]
+  },
+  "45": {
+   "th": "โรคแอนแทรกซ์",
+   "en": "Anthrax",
+   "icd10": "A22.0, A22.1-A22.2, A22.7-A22.9",
+   "organism": "",
+   "category": "กลุ่มโรคติดต่อจากสัตว์สู่คน",
+   "defs": [
+    {
+     "id": "D36",
+     "th": "โรคแอนแทรกซ์",
+     "en": "Anthrax"
+    }
+   ]
+  },
+  "46": {
+   "th": "โรคทริคิโนสิส",
+   "en": "Trichinosis, Trichinellosis, Trichiniasis",
+   "icd10": "B75",
+   "organism": "",
+   "category": "กลุ่มโรคติดต่อจากสัตว์สู่คน",
+   "defs": [
+    {
+     "id": "D33",
+     "th": "โรคทริคิโนสิส",
+     "en": "Trichinosis, Trichinellosis หรือ Trichiniasis"
+    }
+   ]
+  },
+  "52": {
+   "th": "โรคคางทูม",
+   "en": "Mumps",
+   "icd10": "B26.0–B26.3, B26.8–B26.9",
+   "organism": "1 Mumps virus; 2 IgM/IgG positive; 3 IgM/IgG Negative; 9 Unknown",
+   "category": "กลุ่มโรคติดเชื้อที่ป้องกันได้ด้วยวัคซีน",
+   "defs": [
+    {
+     "id": "D41",
+     "th": "โรคคางทูม",
+     "en": "Mumps"
+    }
+   ]
+  },
+  "53": {
+   "th": "โรคบาดทะยักในเด็กแรกเกิด",
+   "en": "Neonatal Tetanus",
+   "icd10": "A33",
+   "organism": "",
+   "category": "กลุ่มโรคติดเชื้อที่ป้องกันได้ด้วยวัคซีน",
+   "defs": [
+    {
+     "id": "D43",
+     "th": "โรคบาดทะยักในทารกแรกเกิด",
+     "en": "Neonatal tetanus"
+    }
+   ]
+  },
+  "54": {
+   "th": "เยื่อหุ้มสมองอักเสบ",
+   "en": "Unspecified meningitis",
+   "icd10": "A32.1, A87.0-A87.2, A87.8-A87.9, B00.3, B01.0, B02.1, B37.5, B38.4, B45.1, G00, G00.0-G00.3, G00.8-G00.9, G01, G02.0-G02.1, G02.8, G03.0, G03.8, G03.9",
+   "organism": "1 Haemophilus meningitis; 2 Pneumococcal meningitis; 3 Streptococcal meningitis; 4 Staphylococcal meningitis",
+   "category": "กลุ่มโรคติดเชื้อระบบประสาทส่วนกลาง",
+   "defs": [
+    {
+     "id": "D18",
+     "th": "เยื่อหุ้มสมองอักเสบที่มิได้ระบุเชื้อสาเหตุ",
+     "en": "Unspecified meningitis"
+    }
+   ]
+  },
+  "55": {
+   "th": "เยื่อหุ้มสมองอักเสบจากพยาธิ",
+   "en": "Eosinophilic meningitis",
+   "icd10": "B83.2, G02.8",
+   "organism": "1 Angiostrongyliasis due to Parastrongylus cantonensis; 2 Meningitis in other specified infectious and parasitic diseases classified elsewhere",
+   "category": "กลุ่มโรคติดเชื้อระบบประสาทส่วนกลาง",
+   "defs": [
+    {
+     "id": "D17",
+     "th": "เยื่อหุ้มสมองอักเสบจากพยาธิ",
+     "en": "Eosinophilic meningitis"
+    }
+   ]
+  },
+  "58": {
+   "th": "รับประทานเห็ดมีพิษ",
+   "en": "Mushroom poisoning",
+   "icd10": "T62.0",
+   "organism": "",
+   "category": "กลุ่มโรคระบบทางเดินอาหารและน้ำ",
+   "defs": []
+  },
+  "65": {
+   "th": "อาการอัมพาตกล้ามเนื้ออ่อนปวกเปียกเฉียบพลัน",
+   "en": "Acute Flaccid Paralysis (AFP)",
+   "icd10": "A05.1, A80, A80.0-A80.4, A80.9, G04.0, G36.9, G37.3, G58, G58.8, G58.9, G61.0, G62.9, G70.0, G72.3, G72.4, G81, G81.0, G82, G82.0, G82.2, G82.3, G82.5, G83, G83.0-G83.3, G83.9, G95, G95.9, M60, M79.1, R53",
+   "organism": "",
+   "category": "กลุ่มอาการ",
+   "defs": [
+    {
+     "id": "D45",
+     "th": "โรคอัมพาตกล้ามเนื้ออ่อนปวกเปียกเฉียบพลัน",
+     "en": "Acute Flaccid Paralysis: AFP"
+    }
+   ]
+  },
+  "66": {
+   "th": "ไข้เด็งกี",
+   "en": "Dengue fever (DF)",
+   "icd10": "A90, A97.9",
+   "organism": "1 DENV-1; 2 DENV-2; 3 DENV-3; 4 DENV-4; 9 Unknown",
+   "category": "กลุ่มโรคติดเชื้อที่นำโดยแมลง",
+   "defs": [
+    {
+     "id": "D21",
+     "th": "ไข้เลือดออก",
+     "en": "Dengue fever"
+    }
+   ]
+  },
+  "68": {
+   "th": "โรคลิชมาเนีย",
+   "en": "Leishmaniasis",
+   "icd10": "B55.0, B55.1, B55.2, B55.9",
+   "organism": "",
+   "category": "กลุ่มโรคติดต่อจากสัตว์สู่คน",
+   "defs": [
+    {
+     "id": "D24",
+     "th": "โรคลิซมาเนีย",
+     "en": "Leishmaniasis"
+    }
+   ]
+  },
+  "69": {
+   "th": "โรคไวรัสตับอักเสบเฉียบพลัน ชนิด ดี",
+   "en": "Acute hepatitis D virus",
+   "icd10": "B17.0",
+   "organism": "",
+   "category": "กลุ่มโรคติดต่อทางเพศสัมพันธ์",
+   "defs": [
+    {
+     "id": "D71",
+     "th": "โรคไวรัสตับอักเสบเฉียบพลันชนิดบี ชนิดซี และชนิดดี",
+     "en": "Acute hepatitis B, Acute hepatitis C and Acute hepatitis D"
+    }
+   ]
+  },
+  "70": {
+   "th": "โรคไวรัสตับอักเสบเฉียบพลัน ชนิด อี",
+   "en": "Acute hepatitis E virus",
+   "icd10": "B17.2",
+   "organism": "",
+   "category": "กลุ่มโรคระบบทางเดินอาหารและน้ำ",
+   "defs": [
+    {
+     "id": "D51",
+     "th": "โรคไวรัสตับอักเสบเฉียบพลันชนิดเอและชนิดอี",
+     "en": "Acute hepatitis A and Acute hepatitis E"
+    }
+   ]
+  },
+  "71": {
+   "th": "โรคมือเท้าปาก",
+   "en": "Hand foot and mouth disease",
+   "icd10": "B08.4, B08.5",
+   "organism": "1 Coxsackievirus A; 2 Coxsackievirus B; 3 Enterovirus 71; 4 Echovirus; 5 Enterovirus sp.; 9 Unknown",
+   "category": "กลุ่มโรคติดเชื้อจากการสัมผัส",
+   "defs": [
+    {
+     "id": "D63",
+     "th": "โรคมือเท้าปาก",
+     "en": "Hand foot and mouth disease"
+    }
+   ]
+  },
+  "72": {
+   "th": "โรคเมลิออยโดสิส (ไข้ดิน)",
+   "en": "Melioidosis",
+   "icd10": "A24.1–A24.4",
+   "organism": "",
+   "category": "กลุ่มโรคติดเชื้อจากการสัมผัส",
+   "defs": [
+    {
+     "id": "D62",
+     "th": "โรคเมลิออยโดสิส",
+     "en": "Melioidosis"
+    }
+   ]
+  },
+  "74": {
+   "th": "ไข้ดำแดง",
+   "en": "Scarlet fever",
+   "icd10": "A38",
+   "organism": "",
+   "category": "กลุ่มโรคติดเชื้อจากการสัมผัส",
+   "defs": [
+    {
+     "id": "D26",
+     "th": "ไข้ดำแดง",
+     "en": "Scarlet fever"
+    }
+   ]
+  },
+  "75": {
+   "th": "โรคพยาธิใบไม้ตับ",
+   "en": "Liver fluke",
+   "icd10": "B66.0",
+   "organism": "",
+   "category": "กลุ่มโรคระบบทางเดินอาหารและน้ำ",
+   "defs": [
+    {
+     "id": "D53",
+     "th": "โรคพยาธิใบไม้ตับ",
+     "en": "Liver fluke"
+    }
+   ]
+  },
+  "76": {
+   "th": "โรคเท้าช้าง",
+   "en": "Lymphatic filariasis",
+   "icd10": "B74.0–B74.2, B74.9",
+   "organism": "1 Wuchereria bancrofti; 2 Brugia malayi; 3 Brugia timori; 9 Unknown",
+   "category": "กลุ่มโรคติดเชื้อที่นำโดยแมลง",
+   "defs": [
+    {
+     "id": "D23",
+     "th": "โรคเท้าช้าง",
+     "en": "Lymphatic filariasis"
+    }
+   ]
+  },
+  "79": {
+   "th": "โรคเริมของอวัยวะสืบพันธุ์และทวารหนัก",
+   "en": "Anogenital Herpes",
+   "icd10": "A60.0–A60.1, A60.9",
+   "organism": "",
+   "category": "กลุ่มโรคติดต่อทางเพศสัมพันธ์",
+   "defs": [
+    {
+     "id": "D70",
+     "th": "โรคเริมของอวัยวะสืบพันธุ์และทวารหนัก",
+     "en": "Anogenital Herpes"
+    }
+   ]
+  },
+  "80": {
+   "th": "โรคหูดอวัยวะเพศและทวารหนัก",
+   "en": "Condyloma acuminata / Venereal warts",
+   "icd10": "A63.0",
+   "organism": "",
+   "category": "กลุ่มโรคติดต่อทางเพศสัมพันธ์",
+   "defs": [
+    {
+     "id": "D74",
+     "th": "โรคหูดอวัยวะเพศและทวารหนัก",
+     "en": "Condyloma Acuminata, Venereal Warts"
+    }
+   ]
+  },
+  "82": {
+   "th": "โรคติดเชื้อสเตร็พโตคอคคัสซูอิส",
+   "en": "Streptococcus suis infection",
+   "icd10": "A40.8",
+   "organism": "",
+   "category": "กลุ่มโรคติดต่อจากสัตว์สู่คน",
+   "defs": [
+    {
+     "id": "D31",
+     "th": "โรคติดเชื้อสเตร็ปโตคอคคัสซูอิส",
+     "en": "Streptococcus suis infection"
+    }
+   ]
+  },
+  "83": {
+   "th": "โรคบรูเซลโลสิส",
+   "en": "Brucellosis",
+   "icd10": "A23.0, A23.1-A23.3, A23.8-A23.9",
+   "organism": "1 Brucella melitensis; 2 Brucella abortus; 3 Brucella suis; 4 Brucella canis; 5 Other brucellosis; 6 Brucellosis, unspecified",
+   "category": "กลุ่มโรคติดต่อจากสัตว์สู่คน",
+   "defs": [
+    {
+     "id": "D32",
+     "th": "โรคบรูเซลโลสิส",
+     "en": "Brucellosis"
+    }
+   ]
+  },
+  "84": {
+   "th": "ไข้ปวดข้อยุงลาย",
+   "en": "Chikungunya fever",
+   "icd10": "A92.0",
+   "organism": "1 Asian; 2 West African; 3 ECSA; 4 Chikungunya virus, Unspecified; 9 Unknown",
+   "category": "กลุ่มโรคติดเชื้อที่นำโดยแมลง",
+   "defs": [
+    {
+     "id": "D19",
+     "th": "ไข้ปวดข้อยุงลาย",
+     "en": "Chikungunya fever"
+    }
+   ]
+  },
+  "85": {
+   "th": "โรคโบทูลิซึม",
+   "en": "Botulism",
+   "icd10": "A05.1",
+   "organism": "",
+   "category": "กลุ่มโรคระบบทางเดินอาหารและน้ำ",
+   "defs": [
+    {
+     "id": "D50",
+     "th": "โรคโบทูลิซึม",
+     "en": "Botulism"
+    }
+   ]
+  },
+  "87": {
+   "th": "โรคติดเชื้อไวรัสซิกา",
+   "en": "Zika virus disease",
+   "icd10": "A92.5, O98.5, P35.4, U06.9",
+   "organism": "1 Asian; 2 African; 3 Zika virus, Unspecified; 9 Unknown",
+   "category": "กลุ่มโรคติดเชื้อที่นำโดยแมลง",
+   "defs": [
+    {
+     "id": "D22",
+     "th": "โรคติดเชื้อไวรัสซิกา",
+     "en": "Zika virus disease"
+    }
+   ]
+  },
+  "90": {
+   "th": "ไข้เอนเทอโรไวรัส",
+   "en": "Enterovirus Fever",
+   "icd10": "A85.0, A87.0, B34.1",
+   "organism": "",
+   "category": "กลุ่มโรคติดเชื้อจากการสัมผัส",
+   "defs": [
+    {
+     "id": "D60",
+     "th": "ไข้เอนเทอโรไวรัส",
+     "en": "Enterovirus fever"
+    }
+   ]
+  },
+  "91": {
+   "th": "ไข้หวัดนก",
+   "en": "Avian Influenza",
+   "icd10": "J09",
+   "organism": "1 H5; 2 H7; 3 H9; 8 Other specify; 9 Unknown",
+   "category": "กลุ่มโรคติดต่อจากสัตว์สู่คน",
+   "defs": [
+    {
+     "id": "D27",
+     "th": "ไข้หวัดนก",
+     "en": "Avian Influenza"
+    }
+   ]
+  },
+  "92": {
+   "th": "โรคติดเชื้อไวรัสโคโรนา 2019",
+   "en": "Coronavirus disease 2019 (COVID-19)",
+   "icd10": "U07.1, U07.2, U10.9",
+   "organism": "",
+   "category": "กลุ่มโรคติดเชื้อระบบทางเดินหายใจ",
+   "defs": []
+  },
+  "93": {
+   "th": "ไข้หัดเยอรมันแต่กำเนิด",
+   "en": "Congenital rubella syndrome",
+   "icd10": "P35.0",
+   "organism": "1 Serology positive; 2 Serology negative; 3 PCR positive; 4 PCR negative; 5 Inconclusive; 9 Unknown",
+   "category": "กลุ่มโรคติดเชื้อที่ป้องกันได้ด้วยวัคซีน",
+   "defs": [
+    {
+     "id": "D39",
+     "th": "ไข้หัดเยอรมันแต่กำเนิด",
+     "en": "Congenital Rubella Syndrome: CRS"
+    }
+   ]
+  },
+  "94": {
+   "th": "โรคฝีดาษวานร",
+   "en": "Mpox",
+   "icd10": "B04",
+   "organism": "",
+   "category": "กลุ่มโรคติดเชื้อจากการสัมผัส",
+   "defs": []
+  },
+  "95": {
+   "th": "ลีเจียนแนร์",
+   "en": "Legionnaires' disease",
+   "icd10": "A48.1",
+   "organism": "",
+   "category": "กลุ่มโรคติดเชื้อระบบทางเดินหายใจ",
+   "defs": []
+  },
+  "96": {
+   "th": "โรคติดเชื้อไวรัสอาร์เอสวี",
+   "en": "RSV (Respiratory Syncytial Virus)",
+   "icd10": "B97.4, J12.1, J20.5, J21.0",
+   "organism": "1 Respiratory Syncytial Virus; 2 Acute bronchiolitis caused by RSV; 3 Pneumonia caused by RSV; 4 Acute bronchitis caused by RSV",
+   "category": "กลุ่มโรคติดเชื้อระบบทางเดินหายใจ",
+   "defs": []
+  },
+  "98": {
+   "th": "ไข้ออกผื่น",
+   "en": "Viral exanthem",
+   "icd10": "B08.2, B08.3, B09",
+   "organism": "",
+   "category": "กลุ่มอาการ",
+   "defs": []
+  }
+ }
+}

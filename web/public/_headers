@@ -1,0 +1,28 @@
+# Security headers ของ Cloudflare Pages (Vite คัดลอกไฟล์นี้ไปไว้ใน dist/)
+# เว็บเป็นไฟล์ static ล้วน: ไม่มี backend ไม่มีฟอร์ม ไม่มี cookie โหลดจากโดเมนอื่นเฉพาะ Cloudflare Web Analytics (นับผู้เข้าชม ไม่ใช้ cookie, เปิดที่ Pages > Metrics แล้ว Cloudflare แทรกสคริปต์ให้ตอน deploy)
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Resource-Policy: same-origin
+
+# ไฟล์โปรแกรมมีชื่อแบบ hash: แคชได้ยาว
+/assets/app/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# ข้อมูลอัปเดตทุกรอบ Airflow: ให้ตรวจของใหม่เสมอ (เว็บแนบ ?v=<เวลาสร้างข้อมูล> อยู่แล้ว)
+/data/*
+  Cache-Control: public, max-age=60, must-revalidate
+/data/meta.json
+  Cache-Control: no-cache
+
+# ข้อมูลครบสำหรับเจ้าหน้าที่: Functions ตรวจ session ก่อนส่ง (functions/data-full/_middleware.ts) ห้ามแคชร่วม
+/data-full/*
+  Cache-Control: private, no-cache
+  X-Robots-Tag: noindex
+/api/*
+  Cache-Control: no-store

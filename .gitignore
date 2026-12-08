@@ -1,0 +1,48 @@
+# ---------- ข้อมูลจากฐานข้อมูล / ไฟล์ส่งออก: ห้ามเข้า git ----------
+*.ipynb
+*.xlsx
+*.xls
+*.csv
+!pipeline/lookups/*.csv
+*.parquet
+*.db
+*.sqlite
+pipeline/demo/
+# ข้อมูลที่ export (สร้างใหม่ได้ทุกรอบ) · data-full = ไม่ปกปิดค่าน้อย
+web/public/data/
+web/public/data-full/
+web/data-full/
+public-web/public/data/
+.staging/
+
+# ---------- รหัสผ่าน / key ----------
+.env
+.env.*
+.dev.vars
+*.pem
+*-key.json
+
+# ---------- สร้างใหม่ได้ ----------
+web/dist/
+public-web/dist/
+node_modules/
+.wrangler/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+
+# ---------- ไฟล์ทำงานที่ไม่เกี่ยวกับโค้ด ----------
+*.zip
+*.docx
+~$*
+Video Demo/
+01_Daily_Situation.png
+02_Weekly_Situation.png
+# ระบบนิยามโรค ddscode เป็นอีกโปรเจกต์
+web d506 search/
+
+# เว็บประชาชนเป็นอีก repo (ddsinfo) ที่วางซ้อนในโฟลเดอร์นี้
+public-web/
+# เอกสารภายในของ datamart
+DataDic*

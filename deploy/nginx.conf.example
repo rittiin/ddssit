@@ -1,0 +1,70 @@
+# ตัวอย่าง nginx สำหรับวางทั้งสองเว็บบนเซิร์ฟเวอร์ของหน่วยงาน (แทน Cloudflare Pages)
+# แปลงมาจาก web/public/_headers และ public-web/public/_headers (ไฟล์ _headers ใช้ได้เฉพาะ Cloudflare/Netlify)
+# แก้ server_name / ssl_certificate / root ตามจริง · ทดสอบด้วย  nginx -t
+#
+# บนเซิร์ฟเวอร์ไฟล์ธรรมดา (ไม่มี Pages Functions):
+#   - ddssit: ไม่มีระบบเข้าสู่ระบบ -> หน้าเว็บซ่อนปุ่มเข้าสู่ระบบ/สไลด์เอง · build โดยไม่ตั้ง WITH_LOGIN (ไม่มี data-full/ ใน dist)
+#   - ddsinfo: /api/check (เก็บผลแบบประเมิน) ไม่มี -> หน้าเว็บทำงานปกติ แค่ไม่ได้บันทึกผล
+#   - ไม่มี Cloudflare Web Analytics (ต้องใช้ระบบนับผู้เข้าชมของหน่วยงาน แล้วแก้ CSP ให้อนุญาตโดเมนนั้น)
+
+# ---- ค่าร่วม: security headers (ต้องใส่ซ้ำในทุก location ที่มี add_header ของตัวเอง เพราะ nginx ไม่สืบทอด)
+map $host $dds_geo {                     # เว็บประชาชนใช้ตำแหน่งได้ (ปุ่ม "ใช้ตำแหน่งของฉัน") แดชบอร์ดไม่ใช้
+    default          "geolocation=()";
+    info.example.go.th "geolocation=(self)";
+}
+
+server {
+    listen 443 ssl http2;
+    server_name sit.example.go.th;              # แดชบอร์ด ddssit
+    ssl_certificate     /etc/ssl/dds/fullchain.pem;
+    ssl_certificate_key /etc/ssl/dds/privkey.pem;
+    root /var/www/dds-sit/web/dist;             # ผลจาก ./build.sh
+    include /etc/nginx/snippets/dds-site.conf;
+}
+
+server {
+    listen 443 ssl http2;
+    server_name info.example.go.th;             # เว็บประชาชน ddsinfo
+    ssl_certificate     /etc/ssl/dds/fullchain.pem;
+    ssl_certificate_key /etc/ssl/dds/privkey.pem;
+    root /var/www/dds-sit/public-web/dist;
+    include /etc/nginx/snippets/dds-site.conf;
+}
+
+# ---------------------------------------------------------------------------------------------
+# /etc/nginx/snippets/dds-site.conf  (บันทึกเป็นไฟล์แยก แล้ว include ตามข้างบน)
+# ---------------------------------------------------------------------------------------------
+# index index.html;
+# charset utf-8;
+# types { application/json json; }               # (ถ้า mime.types ยังไม่มี json)
+# gzip on; gzip_types application/json text/css application/javascript image/svg+xml;
+# gzip_min_length 512;
+#
+# set $csp "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests";
+#
+# location / {
+#     try_files $uri $uri/ /404.html;
+#     add_header Content-Security-Policy $csp always;
+#     add_header X-Content-Type-Options nosniff always;
+#     add_header X-Frame-Options DENY always;
+#     add_header Referrer-Policy strict-origin-when-cross-origin always;
+#     add_header Permissions-Policy "camera=(), microphone=(), $dds_geo, payment=(), usb=(), interest-cohort=()" always;
+#     add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+#     add_header Cross-Origin-Opener-Policy same-origin always;
+#     add_header Cross-Origin-Resource-Policy same-origin always;
+# }
+# location /assets/app/ {                         # ชื่อไฟล์มี hash: แคชได้ 1 ปี
+#     add_header Cache-Control "public, max-age=31536000, immutable";
+#     add_header X-Content-Type-Options nosniff always;
+# }
+# location /data/ {                               # อัปเดตทุกรอบ (เว็บแนบ ?v=<เวลาสร้างข้อมูล> อยู่แล้ว)
+#     add_header Cache-Control "public, max-age=60, must-revalidate";
+#     add_header X-Content-Type-Options nosniff always;
+# }
+# location = /data/meta.json {
+#     add_header Cache-Control "no-cache";
+#     add_header X-Content-Type-Options nosniff always;
+# }
+# location /data-full/ { return 404; }            # กันไว้อีกชั้น: ข้อมูลไม่ปกปิด ห้ามเปิดบนเซิร์ฟเวอร์ที่ไม่มีระบบเข้าสู่ระบบ
+# location /api/       { return 404; }            # ไม่มี backend (หน้าเว็บรองรับแล้ว)
+# location ~ /(_headers|_routes\.json)$ { return 404; }

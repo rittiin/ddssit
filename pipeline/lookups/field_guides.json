@@ -1,0 +1,157 @@
+{
+  "_note": "ลิงก์สนับสนุนทีมสอบสวนโรค (แก้ไฟล์นี้เมื่อเอกสารมีฉบับใหม่) · jit = path ต่อจาก jit_base · docs = เอกสารของกองระบาดวิทยา · check_links.py ตรวจว่าลิงก์ยังเปิดได้",
+  "updated": "2026-10-29",
+  "jit_base": "https://sites.google.com/view/jit-ddc/หนาแรก/",
+  "general": [
+    {"kind": "criteria", "th": "เกณฑ์การออกสอบสวนโรค (ฉบับ ก.ย. 2569)", "en": "Field investigation criteria (Sep 2026)",
+     "url": "https://ddc.moph.go.th/uploads/ckeditor2//files/RevisedCriteriaforFieldInvestigationDeploymentoftheOutbreakInvestigationTeam_(Revision_09.2569_edited).pdf"},
+    {"kind": "lab", "th": "แนวทางการเก็บ-ส่งตรวจทางห้องปฏิบัติการ", "en": "Specimen collection & shipping",
+     "url": "https://sites.google.com/view/jit-ddc/หนาแรก/เงอนไข-หลกเกณฑ-และทมปฏบตการสอบสวนควบคมโรค/แนวทางการเกบ-สงตรวจทางหองปฏบตการ"},
+    {"kind": "lab", "th": "หลักเกณฑ์สนับสนุนค่าตรวจวิเคราะห์ (เม.ย. 2566)", "en": "Lab test fee support criteria (Apr 2023)",
+     "url": "https://ddc.moph.go.th/uploads/ckeditor2//files/Criteria%20for%20supporting%20analysis%20fees.pdf"},
+    {"kind": "kb", "th": "คลังความรู้ทีม JIT", "en": "JIT knowledge bank",
+     "url": "https://sites.google.com/view/jit-ddc"},
+    {"kind": "kb", "th": "แนวทางเฝ้าระวัง/สอบสวนโรค ทั้งหมด", "en": "All surveillance & investigation guidelines",
+     "url": "https://ddc.moph.go.th/doe/pagecontent.php?page=784&dept=doe"}
+  ],
+  "contacts": [
+    {"th": "กลุ่มพัฒนาระบบสอบสวนฯ กองระบาดวิทยา", "en": "Investigation group, Division of Epidemiology", "value": "0 2590 3810", "href": "tel:025903810"},
+    {"th": "JIT Manager", "en": "JIT Manager", "value": "09 2516 7939", "href": "tel:0925167939"},
+    {"th": "อีเมลกลุ่มสอบสวนโรค", "en": "Investigation group email", "value": "investgroup.boe@gmail.com", "href": "mailto:investgroup.boe@gmail.com"},
+    {"th": "สายด่วนกรมควบคุมโรค", "en": "DDC hotline", "value": "1422", "href": "tel:1422"}
+  ],
+  "odpc": {
+    "_note": "เว็บ สคร. ตามเขตสุขภาพ (เขต 13 = สปคม. กทม.)",
+    "url": "https://ddc.moph.go.th/odpc{r}/",
+    "bkk": "https://ddc.moph.go.th/iudc/"
+  },
+  "codes": {
+    "1":  {"jit": "กลมโรคตดเชอระบบทางเดนอาหารและนำ/โรคอหวาตกโรค-cholera",
+           "docs": [
+             {"kind": "guide", "th": "แนวทางเฝ้าระวัง ป้องกัน ควบคุมอหิวาตกโรค (การระบาดที่ย่างกุ้ง)", "en": "Cholera surveillance & control guideline (Yangon outbreak)", "date": "2569",
+              "url": "https://ddc.moph.go.th/uploads/ckeditor2//files/DOE_%20GuidelinesforSurveillancePreventionandControlofCholerainResponsetotheOutbreakinYangonRepublicoftheUnionofMyanmar_2569.pdf"}
+           ]},
+    "2":  {"jit": "กลมโรคตดเชอระบบทางเดนอาหารและนำ/โรคอจจาระรวงเฉยบพลน-และอาหารเปนพษ-acute-diarrhea-food-poisoning"},
+    "3":  {"jit": "กลมโรคตดเชอระบบทางเดนอาหารและนำ/โรคอจจาระรวงเฉยบพลน-และอาหารเปนพษ-acute-diarrhea-food-poisoning"},
+    "5":  {"jit": "กลมโรคตดเชอระบบทางเดนอาหารและนำ/โรคบดชเกลโลซส-shigellosis"},
+    "6":  {"jit": "กลมโรคตดเชอระบบทางเดนอาหารและนำ/โรคบดมตว-หรอบดจากเชออะมบา-amoebiasis"},
+    "7":  {"jit": "กลมโรคตดเชอระบบทางเดนอาหารและนำ/ไขเอนแทอรค-ไขไทฟอยด-และไขพาราไทฟอยด-enteric-typhois-paratyphoid"},
+    "8":  {"jit": "กลมโรคตดเชอระบบทางเดนอาหารและนำ/ไขเอนแทอรค-ไขไทฟอยด-และไขพาราไทฟอยด-enteric-typhois-paratyphoid"},
+    "9":  {"jit": "กลมโรคตดเชอระบบทางเดนอาหารและนำ/ไขเอนแทอรค-ไขไทฟอยด-และไขพาราไทฟอยด-enteric-typhois-paratyphoid"},
+    "10": {"jit": "กลมโรคตดเชอระบบทางเดนอาหารและนำ/โรคไวรสตบอกเสบเฉยบพลน-ไมระบชนด-acute-hepatitis-unspecified"},
+    "11": {"jit": "กลมโรคตดเชอระบบทางเดนอาหารและนำ/โรคไวรสตบอกเสบเฉยบพลนชนด-a-และ-e-acute-hepatitis-a-e"},
+    "70": {"jit": "กลมโรคตดเชอระบบทางเดนอาหารและนำ/โรคไวรสตบอกเสบเฉยบพลนชนด-a-และ-e-acute-hepatitis-a-e"},
+    "12": {"jit": "กลมโรคตดตอทางเพศสมพนธ/โรคไวรสตบอกเสบเฉบพลนชนด-b-c-และ-d-acute-hepatitis-b-c-d"},
+    "13": {"jit": "กลมโรคตดตอทางเพศสมพนธ/โรคไวรสตบอกเสบเฉบพลนชนด-b-c-และ-d-acute-hepatitis-b-c-d"},
+    "69": {"jit": "กลมโรคตดตอทางเพศสมพนธ/โรคไวรสตบอกเสบเฉบพลนชนด-b-c-และ-d-acute-hepatitis-b-c-d"},
+    "14": {"jit": "กลมโรคตดเชอจากการสมผส/โรคตาแดงจากไวรส-viral-conjunctivitis"},
+    "15": {"jit": "กลมโรคตดเชอระบบทางเดนหายใจ/ไขหวดใหญ-influenza"},
+    "16": {"jit": "กลมโรคตดเชอทปองกนไดดวยวคซน/ไขหดเยอรมน-rubella",
+           "docs": [
+             {"kind": "guide", "th": "แนวทางเฝ้าระวังโรคหัด หัดเยอรมันในหญิงตั้งครรภ์", "en": "Measles & rubella surveillance in pregnant women", "date": "9 ก.ย. 2567",
+              "url": "https://ddc.moph.go.th/uploads/ckeditor2//files/%E0%B9%81%E0%B8%99%E0%B8%A7%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%9D%E0%B9%89%E0%B8%B2%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%87%E0%B9%82%E0%B8%A3%E0%B8%84%E0%B8%AB%E0%B8%B1%E0%B8%94%20%E0%B8%AB%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%A2%E0%B8%AD%E0%B8%A3%E0%B8%A1%E0%B8%B1%E0%B8%99%E0%B9%83%E0%B8%99%E0%B8%AB%E0%B8%8D%E0%B8%B4.pdf"},
+             {"kind": "lab", "th": "การตรวจวินิจฉัยหัด/หัดเยอรมัน (ELISA, RT-PCR) ช่วงชุดตรวจขาด", "en": "Measles/rubella lab testing (ELISA, RT-PCR) during kit shortage",
+              "url": "https://ddc.moph.go.th/uploads/ckeditor2//files/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%A5%E0%B8%B3%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AA%E0%B8%B3%E0%B8%84%E0%B8%B1%E0%B8%8D%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%A7%E0%B8%B4%E0%B8%99%E0%B8%B4%E0%B8%88%E0%B8%89%E0%B8%B1%E0%B8%A2_Fina.pdf"}
+           ]},
+    "93": {"jit": "กลมโรคตดเชอทปองกนไดดวยวคซน/ไขหดเยอรมน-rubella",
+           "docs": [
+             {"kind": "guide", "th": "แนวทางเฝ้าระวังโรคหัด หัดเยอรมันในหญิงตั้งครรภ์", "en": "Measles & rubella surveillance in pregnant women", "date": "9 ก.ย. 2567",
+              "url": "https://ddc.moph.go.th/uploads/ckeditor2//files/%E0%B9%81%E0%B8%99%E0%B8%A7%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%9D%E0%B9%89%E0%B8%B2%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%87%E0%B9%82%E0%B8%A3%E0%B8%84%E0%B8%AB%E0%B8%B1%E0%B8%94%20%E0%B8%AB%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%A2%E0%B8%AD%E0%B8%A3%E0%B8%A1%E0%B8%B1%E0%B8%99%E0%B9%83%E0%B8%99%E0%B8%AB%E0%B8%8D%E0%B8%B4.pdf"}
+           ]},
+    "17": {"jit": "กลมโรคตดเชอทปองกนไดดวยวคซน/โรคสกใส-chikenpox"},
+    "18": {"jit": "กลมโรคตดเชอจากการสมผส/ไขไมทราบสาเหต-fever-of-unknown-origin-fuo"},
+    "19": {"jit": "กลมโรคตดเชอระบบประสาทสวนกลาง/ไขกาฬหลงแอน-meningococcal-meningitis"},
+    "20": {"jit": "กลมโรคตดเชอทปองกนไดดวยวคซน/โรคอมพาตกลามเนอออนปวกเปยกเฉยบพลน-และโปลโอ-afppolio",
+           "docs": [
+             {"kind": "guide", "th": "แนวทางการเฝ้าระวังโรค AFP (ปรับปรุง 15 ต.ค. 2568)", "en": "AFP surveillance guideline (rev. 15 Oct 2025)", "date": "15 ต.ค. 2568",
+              "url": "https://ddc.moph.go.th/uploads/ckeditor2//files/DOE_guideline_AFP_2568.pdf"}
+           ]},
+    "65": {"jit": "กลมโรคตดเชอทปองกนไดดวยวคซน/โรคอมพาตกลามเนอออนปวกเปยกเฉยบพลน-และโปลโอ-afppolio",
+           "docs": [
+             {"kind": "guide", "th": "แนวทางการเฝ้าระวังโรค AFP (ปรับปรุง 15 ต.ค. 2568)", "en": "AFP surveillance guideline (rev. 15 Oct 2025)", "date": "15 ต.ค. 2568",
+              "url": "https://ddc.moph.go.th/uploads/ckeditor2//files/DOE_guideline_AFP_2568.pdf"}
+           ]},
+    "21": {"jit": "กลมโรคตดเชอทปองกนไดดวยวคซน/ไขหด-measles",
+           "docs": [
+             {"kind": "guide", "th": "แนวทางการเฝ้าระวังและสอบสวนโรคหัด", "en": "Measles surveillance & investigation guideline", "date": "9 ก.ย. 2567",
+              "url": "https://ddc.moph.go.th/uploads/ckeditor2//files/%E0%B9%81%E0%B8%99%E0%B8%A7%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%9D%E0%B9%89%E0%B8%B2%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%87%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%AA%E0%B8%AD%E0%B8%9A%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B8%AB%E0%B8%B1%E0%B8%94_Ver09092567.pdf"},
+             {"kind": "lab", "th": "การตรวจวินิจฉัยหัด/หัดเยอรมัน (ELISA, RT-PCR) ช่วงชุดตรวจขาด", "en": "Measles/rubella lab testing (ELISA, RT-PCR) during kit shortage",
+              "url": "https://ddc.moph.go.th/uploads/ckeditor2//files/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%A5%E0%B8%B3%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AA%E0%B8%B3%E0%B8%84%E0%B8%B1%E0%B8%8D%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%A7%E0%B8%B4%E0%B8%99%E0%B8%B4%E0%B8%88%E0%B8%89%E0%B8%B1%E0%B8%A2_Fina.pdf"}
+           ]},
+    "22": {"jit": "กลมโรคตดเชอทปองกนไดดวยวคซน/ไขหด-measles",
+           "docs": [
+             {"kind": "guide", "th": "แนวทางการเฝ้าระวังและสอบสวนโรคหัด", "en": "Measles surveillance & investigation guideline", "date": "9 ก.ย. 2567",
+              "url": "https://ddc.moph.go.th/uploads/ckeditor2//files/%E0%B9%81%E0%B8%99%E0%B8%A7%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%9D%E0%B9%89%E0%B8%B2%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%87%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%AA%E0%B8%AD%E0%B8%9A%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B8%AB%E0%B8%B1%E0%B8%94_Ver09092567.pdf"}
+           ]},
+    "23": {"jit": "กลมโรคตดเชอทปองกนไดดวยวคซน/โรคคอตบ-diphtheria"},
+    "24": {"jit": "กลมโรคตดเชอทปองกนไดดวยวคซน/โรคไอกรน-pertussis"},
+    "25": {"jit": "กลมโรคตดเชอทปองกนไดดวยวคซน/โรคบาดทะยก-tetanus"},
+    "53": {"jit": "กลมโรคตดเชอทปองกนไดดวยวคซน/โรคบาดทะยก-tetanus"},
+    "26": {"jit": "กลมโรคตดเชอทนำโดยแมลง/ไขเลอดออก-dengue-fever"},
+    "27": {"jit": "กลมโรคตดเชอทนำโดยแมลง/ไขเลอดออก-dengue-fever"},
+    "66": {"jit": "กลมโรคตดเชอทนำโดยแมลง/ไขเลอดออก-dengue-fever"},
+    "28": {"jit": "กลมโรคตดเชอระบบประสาทสวนกลาง/ไขสมองอกเสบไมระบเชอสาเหต-unspecified-encephalitis"},
+    "29": {"jit": "กลมโรคตดเชอระบบประสาทสวนกลาง/ไขสมองอกเสบเจแปนนส-japanese-b-encephalitis"},
+    "30": {"jit": "กลมโรคตดเชอทนำโดยแมลง/ไขมาลาเรย-malaria"},
+    "31": {"jit": "กลมโรคตดเชอระบบทางเดนหายใจ/โรคปอดอกเสบ-หรอโรคปอดบวม-pnuemonia"},
+    "35": {"jit": "กลมโรคตดเชอจากการสมผส/โรคเรอน-leprosy"},
+    "37": {"jit": "กลมโรคตดตอทางเพศสมพนธ/โรคซฟลส-syphilis",
+           "docs": [
+             {"kind": "guide", "th": "แนวทางเฝ้าระวังและสอบสวนโรคซิฟิลิสแต่กำเนิด (เด็กอายุต่ำกว่า 2 ปี)", "en": "Congenital syphilis surveillance & investigation (under 2 years)", "date": "เม.ย. 2569",
+              "url": "https://ddc.moph.go.th/uploads/ckeditor2//files/DOE_CongenitalSyphilisGuidelineInvestigation_VersionApril2026.pdf"}
+           ]},
+    "38": {"jit": "กลมโรคตดตอทางเพศสมพนธ/โรคหนองใน-gonorrhea"},
+    "39": {"jit": "กลมโรคตดตอทางเพศสมพนธ"},
+    "80": {"jit": "กลมโรคตดตอทางเพศสมพนธ"},
+    "40": {"jit": "กลมโรคตดตอทางเพศสมพนธ/โรคแผลรมออน-chancroid"},
+    "41": {"jit": "กลมโรคตดตอทางเพศสมพนธ/กามโรคของตอมและทอนำเหลอง-lymphogranuloma-venereum-graniloma-inguinale"},
+    "79": {"jit": "กลมโรคตดตอทางเพศสมพนธ/โรคเรมของอวยวะสบพนธและทวารหนก-anogenital-herpes"},
+    "42": {"jit": "กลมโรคตดตอระหวางสตวและคน/โรคพษสนขบา-rabies"},
+    "43": {"jit": "กลมโรคตดตอระหวางสตวและคน/โรคเลปโตสไปโรสส-leptospirosis"},
+    "44": {"jit": "กลมโรคตดเชอทนำโดยแมลง/โรคสครบไทฟส-scrub-typhus"},
+    "45": {"jit": "กลมโรคตดตอระหวางสตวและคน/โรคแอนแทรกซ-anthrax",
+           "docs": [
+             {"kind": "guide", "th": "แนวทางการเฝ้าระวังและสอบสวนโรคแอนแทรกซ์ (สำหรับ สสจ.)", "en": "Anthrax surveillance & investigation guideline (provincial)", "date": "1 มิ.ย. 2568",
+              "url": "https://ddc.moph.go.th/uploads/ckeditor2//files/1.%E0%B9%81%E0%B8%99%E0%B8%A7%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%9D%E0%B9%89%E0%B8%B2%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%87%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%AA%E0%B8%AD%E0%B8%9A%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B9%82%E0%B8%A3%E0%B8%84%E0%B9%81%E0%B8%AD%E0%B8%99%E0%B9%81%E0%B8%97%E0%B8%A3%E0%B8%81%E0%B8%8B%E0%B9%8C.pdf"},
+             {"kind": "lab", "th": "แนวทางการส่งตรวจทางห้องปฏิบัติการ กรณีสงสัยแอนแทรกซ์", "en": "Lab specimen submission for suspected anthrax", "date": "2568",
+              "url": "https://ddc.moph.go.th/uploads/ckeditor2//files/%E0%B9%81%E0%B8%99%E0%B8%A7%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B9%88%E0%B8%87%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%AB%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%9A%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3_Anthrax%20%E0%B8%9E%E0%B8%84%2068.pdf"}
+           ]},
+    "46": {"jit": "กลมโรคตดตอระหวางสตวและคน/โรคทรคโนสส-trichinosis"},
+    "52": {"jit": "กลมโรคตดเชอทปองกนไดดวยวคซน/โรคคางทม-mumps"},
+    "54": {"jit": "กลมโรคตดเชอระบบประสาทสวนกลาง/เยอหมสมองอกเสบ-meningitis"},
+    "55": {"jit": "กลมโรคตดเชอระบบประสาทสวนกลาง"},
+    "58": {"jit": "กลมโรคตดเชอระบบทางเดนอาหารและนำ/เหดพษ-mushroom-poisoning"},
+    "68": {"jit": "กลมโรคตดเชอทนำโดยแมลง/โรคลชมาเนย-leishmaniasis"},
+    "71": {"jit": "กลมโรคตดเชอจากการสมผส/โรคมอเทาปาก-และ-ไขเอนเทอโรไวรส-hand-food-and-mouth-disease"},
+    "90": {"jit": "กลมโรคตดเชอจากการสมผส/โรคมอเทาปาก-และ-ไขเอนเทอโรไวรส-hand-food-and-mouth-disease"},
+    "72": {"jit": "กลมโรคตดเชอจากการสมผส/โรคเมลออยโดสส-melioidosis"},
+    "74": {"jit": "กลมโรคตดเชอระบบทางเดนหายใจ/ไขดำแดง-scarlet-fever"},
+    "75": {"jit": "กลมโรคตดเชอระบบทางเดนอาหารและนำ/โรคพยาธใบไมตบ-liver-fluke"},
+    "76": {"jit": "กลมโรคตดเชอทนำโดยแมลง/โรคเทาชาง-lymphatic-filariasis"},
+    "82": {"jit": "กลมโรคตดตอระหวางสตวและคน/โรคตดเชอสเตรปโตคอคคสซอส-streptococcus-suis"},
+    "83": {"jit": "กลมโรคตดตอระหวางสตวและคน/โรคบรเซลโลสส-brucellosis"},
+    "84": {"jit": "กลมโรคตดเชอทนำโดยแมลง/ไขปวดขอยงลาย-chikengunya-fever"},
+    "85": {"jit": "กลมโรคตดเชอระบบทางเดนอาหารและนำ/โรคโบทลซม-boturism"},
+    "87": {"jit": "กลมโรคตดเชอทนำโดยแมลง/โรคตดเชอไวรสซกา-zika-virus-disease",
+           "docs": [
+             {"kind": "guide", "th": "แนวทางเฝ้าระวังโรคติดเชื้อไวรัสซิกาและการเก็บตัวอย่าง", "en": "Zika surveillance & specimen collection guideline", "date": "16 ก.พ. 2567",
+              "url": "https://ddc.moph.go.th/uploads/ckeditor2//files/%E0%B8%A3%E0%B8%A7%E0%B8%A1_%E0%B9%81%E0%B8%99%E0%B8%A7%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%9D%E0%B9%89%E0%B8%B2%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%87%E0%B9%82%E0%B8%A3%E0%B8%84%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B9%84%E0%B8%A7%E0%B8%A3%E0%B8%B1%E0%B8%AA%E0%B8%8B%E0%B8%B4.pdf"}
+           ]},
+    "91": {"jit": "กลมโรคตดเชอระบบทางเดนหายใจ/ไขหวดนก-avian-influenza",
+           "docs": [
+             {"kind": "guide", "th": "แนวทางการเฝ้าระวังและสอบสวนโรคไข้หวัดนก", "en": "Avian influenza surveillance & investigation guideline", "date": "24 ก.พ. 2569",
+              "url": "https://ddc.moph.go.th/uploads/ckeditor2//files/Guidelines%20for%20the%20SurveillanceandInvestigationofAvianInfluenza_02.2569.pdf"}
+           ]},
+    "92": {"jit": "กลมโรคตดเชอระบบทางเดนหายใจ/โรคตดเชอไวรสโคโรนา-2019-covid-19"},
+    "94": {"jit": "กลมโรคตดเชอจากการสมผส/โรคฝดาษวานร-mpox",
+           "docs": [
+             {"kind": "form", "th": "แบบสอบสวนโรคฝีดาษวานร (ฉบับ 1 ก.ค. 2569)", "en": "Mpox case investigation form (1 Jul 2026)", "date": "1 ก.ค. 2569",
+              "url": "https://ddc.moph.go.th/uploads/ckeditor2//files/MpoxCaseInvestigationForm_Revised_01072026.pdf"},
+             {"kind": "guide", "th": "แนวทางการเฝ้าระวังและสอบสวนโรคฝีดาษวานร", "en": "Mpox surveillance & outbreak investigation guideline",
+              "url": "https://ddc.moph.go.th/uploads/ckeditor2//files/02.%20Guidelines%20for%20Mpox%20Surveillance%20and%20Outbreak%20Investigation.pdf"}
+           ]},
+    "95": {"jit": "กลมโรคตดเชอระบบทางเดนหายใจ/ลเจยนแนร-legionellosis"},
+    "96": {"jit": "กลมโรคตดเชอระบบทางเดนหายใจ"},
+    "98": {"jit": "กลมโรคตดเชอทปองกนไดดวยวคซน/ไขออกผน-viral-exanthem"}
+  }
+}
